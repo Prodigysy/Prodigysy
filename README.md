@@ -1,4 +1,4 @@
-<img src="./assets/terminal.svg" width="100%" alt="Александр Овсянников, Самара. Информационная безопасность и DevOps. Python, C#, Linux, Ansible и Docker." />
+<img src="./assets/server-room.svg" width="100%" alt="Александр Овсянников, Самара. Информационная безопасность и DevOps. Python, C#, Linux, Ansible и Docker." />
 
 ## 👋 Обо мне
 
