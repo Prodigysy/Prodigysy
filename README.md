@@ -25,6 +25,11 @@
 
 ## 🚀 Featured Projects
 
+<p align="center">
+  <a href="https://github.com/Prodigysy/lab4-devops/actions/workflows/check.yml"><img src="https://github.com/Prodigysy/lab4-devops/actions/workflows/check.yml/badge.svg?branch=main" alt="Ansible deployment and HTTP check" /></a>
+  <a href="https://github.com/Prodigysy/cpp-labs/actions/workflows/tests.yml"><img src="https://github.com/Prodigysy/cpp-labs/actions/workflows/tests.yml/badge.svg?branch=main" alt="C++ tests" /></a>
+</p>
+
 <table>
 <tr>
   <td width="50%" valign="top">
