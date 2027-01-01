@@ -1,0 +1,194 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="250" viewBox="0 0 900 250" role="img" aria-labelledby="name description">
+<title id="name">Терминал Prodigysy</title>
+<desc id="description">Александр Овсянников, Самара. Информационная безопасность и DevOps. Python, C#, Linux, Ansible и Docker. Две серверные стойки обмениваются запросом и ответом HTTP 200 OK.</desc>
+<defs>
+  <linearGradient id="bg" x2="1" y2="0.35">
+    <stop stop-color="#172d55"/><stop offset="1" stop-color="#31577e"/>
+  </linearGradient>
+  <pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="9" cy="9" r="1" fill="#435a83" opacity=".38"/></pattern>
+  <clipPath id="frame"><rect x="1" y="1" width="898" height="248" rx="14"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+  <rect width="900" height="250" fill="url(#bg)"/>
+  <rect x="598" y="42" width="302" height="208" fill="url(#grid)"/>
+  <rect width="900" height="42" fill="#253f69"/>
+  <path d="M0 42 H900" stroke="#394361"/>
+  <circle cx="24" cy="21" r="5" fill="#fa788a"/><circle cx="42" cy="21" r="5" fill="#f3bf72"/><circle cx="60" cy="21" r="5" fill="#72dbab"/>
+  <g font-family="Consolas, 'Liberation Mono', monospace" font-size="16">
+    <text x="450" y="27" text-anchor="middle" fill="#b9c9e6">prodigysy@samara: ~</text>
+    <text x="875" y="27" fill="#8da4cc" text-anchor="end">bash</text>
+  </g>
+  <defs>
+    <linearGradient id="top" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#607dbc"/><stop offset="1" stop-color="#354779"/>
+    </linearGradient>
+    <linearGradient id="face" x1="0" x2="1" y1="0" y2="0">
+      <stop stop-color="#21365e"/><stop offset="1" stop-color="#304475"/>
+    </linearGradient>
+    <linearGradient id="floor" x2="0" y2="1">
+      <stop stop-color="#1b2b4a"/><stop offset="1" stop-color="#223c5a"/>
+    </linearGradient>
+    <pattern id="tiles" width="48" height="24" patternUnits="userSpaceOnUse">
+      <path d="M0 12L24 0 48 12 24 24Z" fill="none" stroke="#3b5376" stroke-width=".8"/>
+    </pattern>
+  </defs>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <path d="M615 163L735 103 875 173 755 233Z" fill="#101825" stroke="#283858" stroke-width="2"/>
+    <path d="M615 157L735 97 875 167 755 227Z" fill="url(#floor)" stroke="#48658d"/>
+    <path d="M615 157L735 97 875 167 755 227Z" fill="url(#tiles)"/>
+    <path d="M661 161L725 193 791 160" stroke="#101c33" stroke-width="7" fill="none"/>
+    <path d="M661 161L725 193 791 160" stroke="#4db0d6" stroke-width="1.8" fill="none"/>
+    <path d="M707 167L737 152 771 169" stroke="#7d87d3" stroke-width="1.4" fill="none"/>
+    <g fill="#79e7ff">
+      <circle r="3.1"><animateMotion path="M661 161L725 193 791 160" dur="4s" keyPoints="0;0;1;1" keyTimes="0;.22;.52;1" calcMode="linear" repeatCount="indefinite"/></circle>
+      <circle fill="#6affba" r="3.1"><animateMotion path="M791 160L725 193 661 161" dur="4s" keyPoints="0;0;1;1" keyTimes="0;.56;.86;1" calcMode="linear" repeatCount="indefinite"/></circle>
+    </g>
+    <g transform="translate(691 86)">
+      <path d="M-46 74l46 -23 53 26 -46 23Z" fill="#0c162b" opacity=".8"/>
+      <path d="M-39 0L0 -19 39 0 0 19Z" fill="url(#top)" stroke="#8194c5"/>
+      <path d="M-39 0L0 19V89L-39 70Z" fill="url(#face)" stroke="#435e92"/>
+      <path d="M0 19L39 0V70L0 89Z" fill="#172845" stroke="#38527c"/>
+      <path d="M-30 0L0 -14 30 0 0 14Z" fill="#263951" stroke="#526fa4"/>
+      <path d="M-18 1L0 -8 18 1 0 10Z" fill="#66d6fc" opacity=".22"/>
+      <path d="M-12 0L0 -6 12 0 0 6Z" fill="none" stroke="#66d6fc" stroke-width="1.5"/>
+      <path d="M-38 66l38 19 38 -19" fill="none" stroke="#66d6fc" stroke-width="2"/>
+      <g transform="translate(-36 5) skewY(26)">
+        <g transform="translate(0 0)">
+          <rect width="33" height="10" rx="1.5" fill="#09152d" stroke="#536da1" stroke-width=".6"/>
+          <path d="M3 4H18M3 6.5H18" stroke="#365372" stroke-width="1.1"/>
+          <circle cx="24" cy="5" r="1.4" fill="#6b88c9"/>
+          <circle cx="29" cy="5" r="1.45" fill="#66d6fc"><animate attributeName="opacity" values=".18;1;1;.18;1" begin="0.00s" dur="2.0s" repeatCount="indefinite"/></circle>
+        </g>
+        <g transform="translate(0 12)">
+          <rect width="33" height="10" rx="1.5" fill="#09152d" stroke="#536da1" stroke-width=".6"/>
+          <path d="M3 4H18M3 6.5H18" stroke="#365372" stroke-width="1.1"/>
+          <circle cx="24" cy="5" r="1.4" fill="#6b88c9"/>
+          <circle cx="29" cy="5" r="1.45" fill="#74ffba"><animate attributeName="opacity" values=".18;1;1;.18;1" begin="0.12s" dur="2.2s" repeatCount="indefinite"/></circle>
+        </g>
+        <g transform="translate(0 24)">
+          <rect width="33" height="10" rx="1.5" fill="#09152d" stroke="#536da1" stroke-width=".6"/>
+          <path d="M3 4H18M3 6.5H18" stroke="#365372" stroke-width="1.1"/>
+          <circle cx="24" cy="5" r="1.4" fill="#6b88c9"/>
+          <circle cx="29" cy="5" r="1.45" fill="#66d6fc"><animate attributeName="opacity" values=".18;1;1;.18;1" begin="0.24s" dur="2.4s" repeatCount="indefinite"/></circle>
+        </g>
+        <g transform="translate(0 36)">
+          <rect width="33" height="10" rx="1.5" fill="#09152d" stroke="#536da1" stroke-width=".6"/>
+          <path d="M3 4H18M3 6.5H18" stroke="#365372" stroke-width="1.1"/>
+          <circle cx="24" cy="5" r="1.4" fill="#6b88c9"/>
+          <circle cx="29" cy="5" r="1.45" fill="#74ffba"><animate attributeName="opacity" values=".18;1;1;.18;1" begin="0.36s" dur="2.6s" repeatCount="indefinite"/></circle>
+        </g>
+        <g transform="translate(0 48)">
+          <rect width="33" height="10" rx="1.5" fill="#09152d" stroke="#536da1" stroke-width=".6"/>
+          <path d="M3 4H18M3 6.5H18" stroke="#365372" stroke-width="1.1"/>
+          <circle cx="24" cy="5" r="1.4" fill="#6b88c9"/>
+          <circle cx="29" cy="5" r="1.45" fill="#66d6fc"><animate attributeName="opacity" values=".18;1;1;.18;1" begin="0.48s" dur="2.8s" repeatCount="indefinite"/></circle>
+        </g>
+      </g>
+      <g transform="translate(4 21) skewY(-26)">
+        <rect width="31" height="59" rx="2" fill="#102039" stroke="#293e62"/>
+        <path d="M5 5h21" stroke="#66d6fc" stroke-width="1.3"/>
+        <path d="M5 12v41m4 0v-41m4 0v41m4 0v-41m4 0v41m4 0v-41" stroke="#273d5b" stroke-width="2"/>
+      </g>
+    </g>
+    <g transform="translate(806 99)">
+      <path d="M-46 74l46 -23 53 26 -46 23Z" fill="#0c162b" opacity=".8"/>
+      <path d="M-39 0L0 -19 39 0 0 19Z" fill="url(#top)" stroke="#8194c5"/>
+      <path d="M-39 0L0 19V89L-39 70Z" fill="url(#face)" stroke="#435e92"/>
+      <path d="M0 19L39 0V70L0 89Z" fill="#172845" stroke="#38527c"/>
+      <path d="M-30 0L0 -14 30 0 0 14Z" fill="#263951" stroke="#526fa4"/>
+      <path d="M-18 1L0 -8 18 1 0 10Z" fill="#9b9bff" opacity=".22"/>
+      <path d="M-12 0L0 -6 12 0 0 6Z" fill="none" stroke="#9b9bff" stroke-width="1.5"/>
+      <path d="M-38 66l38 19 38 -19" fill="none" stroke="#9b9bff" stroke-width="2"/>
+      <g transform="translate(-36 5) skewY(26)">
+        <g transform="translate(0 0)">
+          <rect width="33" height="10" rx="1.5" fill="#09152d" stroke="#536da1" stroke-width=".6"/>
+          <path d="M3 4H18M3 6.5H18" stroke="#365372" stroke-width="1.1"/>
+          <circle cx="24" cy="5" r="1.4" fill="#6b88c9"/>
+          <circle cx="29" cy="5" r="1.45" fill="#9b9bff"><animate attributeName="opacity" values=".18;1;1;.18;1" begin="0.40s" dur="2.0s" repeatCount="indefinite"/></circle>
+        </g>
+        <g transform="translate(0 12)">
+          <rect width="33" height="10" rx="1.5" fill="#09152d" stroke="#536da1" stroke-width=".6"/>
+          <path d="M3 4H18M3 6.5H18" stroke="#365372" stroke-width="1.1"/>
+          <circle cx="24" cy="5" r="1.4" fill="#6b88c9"/>
+          <circle cx="29" cy="5" r="1.45" fill="#74ffba"><animate attributeName="opacity" values=".18;1;1;.18;1" begin="0.52s" dur="2.2s" repeatCount="indefinite"/></circle>
+        </g>
+        <g transform="translate(0 24)">
+          <rect width="33" height="10" rx="1.5" fill="#09152d" stroke="#536da1" stroke-width=".6"/>
+          <path d="M3 4H18M3 6.5H18" stroke="#365372" stroke-width="1.1"/>
+          <circle cx="24" cy="5" r="1.4" fill="#6b88c9"/>
+          <circle cx="29" cy="5" r="1.45" fill="#9b9bff"><animate attributeName="opacity" values=".18;1;1;.18;1" begin="0.64s" dur="2.4s" repeatCount="indefinite"/></circle>
+        </g>
+        <g transform="translate(0 36)">
+          <rect width="33" height="10" rx="1.5" fill="#09152d" stroke="#536da1" stroke-width=".6"/>
+          <path d="M3 4H18M3 6.5H18" stroke="#365372" stroke-width="1.1"/>
+          <circle cx="24" cy="5" r="1.4" fill="#6b88c9"/>
+          <circle cx="29" cy="5" r="1.45" fill="#74ffba"><animate attributeName="opacity" values=".18;1;1;.18;1" begin="0.76s" dur="2.6s" repeatCount="indefinite"/></circle>
+        </g>
+        <g transform="translate(0 48)">
+          <rect width="33" height="10" rx="1.5" fill="#09152d" stroke="#536da1" stroke-width=".6"/>
+          <path d="M3 4H18M3 6.5H18" stroke="#365372" stroke-width="1.1"/>
+          <circle cx="24" cy="5" r="1.4" fill="#6b88c9"/>
+          <circle cx="29" cy="5" r="1.45" fill="#9b9bff"><animate attributeName="opacity" values=".18;1;1;.18;1" begin="0.88s" dur="2.8s" repeatCount="indefinite"/></circle>
+        </g>
+      </g>
+      <g transform="translate(4 21) skewY(-26)">
+        <rect width="31" height="59" rx="2" fill="#102039" stroke="#293e62"/>
+        <path d="M5 5h21" stroke="#9b9bff" stroke-width="1.3"/>
+        <path d="M5 12v41m4 0v-41m4 0v41m4 0v-41m4 0v41m4 0v-41" stroke="#273d5b" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+  <g font-family="Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="bold" text-anchor="middle">
+    <rect x="691" y="207" width="112" height="25" rx="6" fill="#0b172b" stroke="#38617a"/>
+    <text x="747" y="224" fill="#79daff" opacity="0">GET /<animate attributeName="opacity" values="1;0;1" keyTimes="0;.55;1" calcMode="discrete" dur="4s" repeatCount="indefinite"/></text>
+    <text x="747" y="224" fill="#72efb5">HTTP 200 OK<animate attributeName="opacity" values="0;1;0" keyTimes="0;.55;1" calcMode="discrete" dur="4s" repeatCount="indefinite"/></text>
+  </g>
+  <g font-family="Consolas, 'Liberation Mono', monospace" font-size="21">
+<g><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.01667;0.97;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/><text x="25" y="77" fill="#70e6bc" font-weight="bold">~ $</text></g>
+<text x="77" y="77" fill="#79dfff"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.02250;0.97;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/>w</text>
+<text x="90" y="77" fill="#79dfff"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.02833;0.97;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/>h</text>
+<text x="103" y="77" fill="#79dfff"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.03417;0.97;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/>o</text>
+<text x="116" y="77" fill="#79dfff"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.04000;0.97;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/>a</text>
+<text x="129" y="77" fill="#79dfff"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.04583;0.97;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/>m</text>
+<text x="142" y="77" fill="#79dfff"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.05167;0.97;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/>i</text>
+<text x="25" y="104" fill="#e1e9ff"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.07250;0.97;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/>Александр Овсянников · Самара</text>
+<g><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15000;0.97;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/><text x="25" y="140" fill="#70e6bc" font-weight="bold">~ $</text></g>
+<text x="77" y="140" fill="#79dfff"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15583;0.97;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/>c</text>
+<text x="90" y="140" fill="#79dfff"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.16167;0.97;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/>a</text>
+<text x="103" y="140" fill="#79dfff"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.16750;0.97;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/>t</text>
+<text x="129" y="140" fill="#79dfff"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.17917;0.97;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/>п</text>
+<text x="142" y="140" fill="#79dfff"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.18500;0.97;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/>р</text>
+<text x="155" y="140" fill="#79dfff"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.19083;0.97;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/>о</text>
+<text x="168" y="140" fill="#79dfff"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.19667;0.97;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/>ф</text>
+<text x="181" y="140" fill="#79dfff"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.20250;0.97;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/>и</text>
+<text x="194" y="140" fill="#79dfff"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.20833;0.97;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/>л</text>
+<text x="207" y="140" fill="#79dfff"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.21417;0.97;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/>ь</text>
+<text x="220" y="140" fill="#79dfff"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.22000;0.97;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/>.</text>
+<text x="233" y="140" fill="#79dfff"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.22583;0.97;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/>t</text>
+<text x="246" y="140" fill="#79dfff"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.23167;0.97;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/>x</text>
+<text x="259" y="140" fill="#79dfff"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.23750;0.97;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/>t</text>
+<text x="25" y="167" fill="#e1e9ff"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.25833;0.97;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/>Информационная безопасность и DevOps</text>
+<g><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.34167;0.97;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/><text x="25" y="203" fill="#70e6bc" font-weight="bold">~ $</text></g>
+<text x="77" y="203" fill="#79dfff"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.34750;0.97;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/>c</text>
+<text x="90" y="203" fill="#79dfff"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.35333;0.97;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/>a</text>
+<text x="103" y="203" fill="#79dfff"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.35917;0.97;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/>t</text>
+<text x="129" y="203" fill="#79dfff"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.37083;0.97;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/>и</text>
+<text x="142" y="203" fill="#79dfff"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.37667;0.97;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/>н</text>
+<text x="155" y="203" fill="#79dfff"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.38250;0.97;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/>с</text>
+<text x="168" y="203" fill="#79dfff"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.38833;0.97;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/>т</text>
+<text x="181" y="203" fill="#79dfff"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.39417;0.97;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/>р</text>
+<text x="194" y="203" fill="#79dfff"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.40000;0.97;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/>у</text>
+<text x="207" y="203" fill="#79dfff"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.40583;0.97;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/>м</text>
+<text x="220" y="203" fill="#79dfff"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.41167;0.97;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/>е</text>
+<text x="233" y="203" fill="#79dfff"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.41750;0.97;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/>н</text>
+<text x="246" y="203" fill="#79dfff"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.42333;0.97;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/>т</text>
+<text x="259" y="203" fill="#79dfff"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.42917;0.97;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/>ы</text>
+<text x="272" y="203" fill="#79dfff"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.43500;0.97;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/>.</text>
+<text x="285" y="203" fill="#79dfff"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.44083;0.97;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/>t</text>
+<text x="298" y="203" fill="#79dfff"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.44667;0.97;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/>x</text>
+<text x="311" y="203" fill="#79dfff"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.45250;0.97;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/>t</text>
+<text x="25" y="230" fill="#e1e9ff"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.47333;0.97;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/>Python · C# · Linux · Ansible · Docker</text>
+  </g>
+</g>
+<rect x="1" y="1" width="898" height="248" rx="14" fill="none" stroke="#364362" stroke-width="2"/>
+</svg>

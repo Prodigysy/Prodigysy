@@ -1,4 +1,9 @@
-<img src="./assets/server-room.svg" width="100%" alt="Александр Овсянников, Самара. Информационная безопасность и DevOps. Python, C#, Linux, Ansible и Docker." />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/server-room.svg" />
+  <img src="./assets/server-day.svg" width="100%" alt="Александр Овсянников, Самара. Информационная безопасность и DevOps. Python, C#, Linux, Ansible и Docker." />
+</picture>
+
+<img src="./assets/circuit.svg" width="100%" alt="" />
 
 ## 👋 Обо мне
 
@@ -8,7 +13,7 @@
 
 Сейчас ищу стажировку или первую работу в области информационной безопасности или DevOps.
 
----
+<img src="./assets/circuit.svg" width="100%" alt="" />
 
 ## ⚙️ Чем пользуюсь
 
@@ -21,7 +26,7 @@
   <img src="https://img.shields.io/badge/%D0%91%D0%B5%D0%B7%D0%BE%D0%BF%D0%B0%D1%81%D0%BD%D0%BE%D1%81%D1%82%D1%8C-Wireshark%20%7C%20Fail2ban%20%7C%20IDS%2FIPS-ff4d4d?style=flat-square" alt="Безопасность, Wireshark, Fail2ban и IDS/IPS" />
 </p>
 
----
+<img src="./assets/circuit.svg" width="100%" alt="" />
 
 ## 🚀 Featured Projects
 
@@ -73,7 +78,7 @@ A team project for a phone repair shop. Customers submit repair requests and tra
 </tr>
 </table>
 
----
+<img src="./assets/circuit.svg" width="100%" alt="" />
 
 ## 📚 Что сейчас изучаю
 
@@ -81,7 +86,7 @@ A team project for a phone repair shop. Customers submit repair requests and tra
 - 🐍 Криптографию и реализацию учебных шифров на Python.
 - 🧩 Автоматизацию настройки серверов и проверку доступности сервисов.
 
----
+<img src="./assets/circuit.svg" width="100%" alt="" />
 
 ## 📊 GitHub Stats
 
@@ -91,7 +96,7 @@ A team project for a phone repair shop. Customers submit repair requests and tra
   <img src="https://streak-stats.demolab.com?user=Prodigysy&hide_border=true&theme=tokyonight&locale=en" alt="GitHub Streak" height="160" />
 </p>
 
----
+<img src="./assets/circuit.svg" width="100%" alt="" />
 
 ## 📫 Как со мной связаться
 
@@ -99,6 +104,8 @@ A team project for a phone repair shop. Customers submit repair requests and tra
   <a href="mailto:miracle.owsyannikov@yandex.ru"><img src="https://img.shields.io/badge/%D0%9F%D0%BE%D1%87%D1%82%D0%B0-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Почта" /></a>
   <a href="https://t.me/PhProdigy"><img src="https://img.shields.io/badge/%D0%A2%D0%B5%D0%BB%D0%B5%D0%B3%D1%80%D0%B0%D0%BC-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Телеграм" /></a>
 </p>
+
+<img src="./assets/circuit.svg" width="100%" alt="" />
 
 ## 🐍 Contribution Snake
 
@@ -108,3 +115,10 @@ A team project for a phone repair shop. Customers submit repair requests and tra
     <img src="https://raw.githubusercontent.com/Prodigysy/Prodigysy/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" />
   </picture>
 </p>
+
+<img src="./assets/circuit.svg" width="100%" alt="" />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Prodigysy/Prodigysy/output/samara-night.svg" />
+  <img src="https://raw.githubusercontent.com/Prodigysy/Prodigysy/output/samara-day.svg" width="100%" alt="Самара на берегу Волги. Чем выше активность на GitHub, тем больше окон горит." />
+</picture>
